@@ -100,3 +100,5 @@ We are exploring Git-hub with the couples assigned the last meeting. We decided 
 Neither requests nor questions in this meeting.
 
 **ATTENDANTS:** Raúl Barba Rojas, Luis Javier Horcajada Torres, Elena Martín Cantero, Marta Molina Gutiérrez, Ismael Pérez Nieves & Marina Prieto Pech. (Everyone of them has approved this Minute).
+
+***
