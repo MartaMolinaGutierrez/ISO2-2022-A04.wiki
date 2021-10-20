@@ -95,7 +95,7 @@ We are exploring Git-hub with the couples assigned the last meeting. We decided 
  
 * Couple of Marta and Isma: the same as Elena and Luisja but by their own, so we have two different versions for the estimations.
  
-5. REQUESTS AND QUESTIONS
+**5. REQUESTS AND QUESTIONS**
 
 Neither requests nor questions in this meeting.
 
