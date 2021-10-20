@@ -102,3 +102,39 @@ Neither requests nor questions in this meeting.
 **ATTENDANTS:** Raúl Barba Rojas, Luis Javier Horcajada Torres, Elena Martín Cantero, Marta Molina Gutiérrez, Ismael Pérez Nieves & Marina Prieto Pech. (Everyone of them has approved this Minute).
 
 ***
+
+**MEETING #3 (15/10/2021)**
+
+A 20 minutes meeting for taking a view on the progress of the teamwork.  
+
+**BUSINESS OF THE DAY**
+
+    1. Choice of the type of system and environment
+ 
+    2. Review of the use case and requirement diagram
+
+    3. Review of the project time estimate and budget
+
+    4. Requests and Questions
+
+***
+
+**1. CHOICE OF THE TYPE OF SYSTEM AND ENVIRONMENT**
+
+We have decided to use Visual Paradigm in version 16.2. We have also decided to use Java as the language of the Application. The version will be determined by the first person uploading code to the repository. We need to ask the teacher whether we have to implement a real client-server application. If so, we will use Spring fo the developing and TomCat for the deployment (UPDATE: in the lesson of 18th-Oct we were told that, although it is not needed to implement the software, we have to design the problem as a client-server application, so we will use Spring and TomCat).
+
+**2. REVIEW OF THE USE CASE AND REQUIREMENT DIAGRAM**
+
+From the requirements diagram we have detected that one requirement was missing, so we uploaded it. From the Use Case Diagram, we had a Generalization (the parent was the actor "Person" and the childrens were "Manager" and "Employee"). We have decided to remove the Generalization, because once the "Person" is logged, it becomes a "Manager" or an "Employee", so it cannot get logged again.
+
+**3. REVIEW OF THE PROJECT TIME ESTIMATE AND BUDGET**
+
+The couples of Elena Martín & Luis Javier Horcajada and Ismael Pérez & Marta Molina, brought two versions of the time and cost estimation. Both versions were pretty similars, so we mixed them in an extra meeting, and the couple of Marina Prieto & Raúl Barba agreed with the final version. 
+
+Each Funtional Requirement was mapped to a Use Case, and each Use Case is related to an Iteration. By the way, we need to ask the teacher whether if it necessary to make two tables, one for the client and other for the server (UPLOAD: in the lesson of 18th-Oct we learned about Funtional Grouping, so we will make the estimation with that).
+
+**4. REUQESTS AND QUESTIONS**
+
+Neither requests nor questions in this meeting.
+
+**ATTENDANTS:** Raúl Barba Rojas, Luis Javier Horcajada Torres, Elena Martín Cantero, Marta Molina Gutiérrez, Ismael Pérez Nieves & Marina Prieto Pech. (Everyone of them has approved this Minute).
