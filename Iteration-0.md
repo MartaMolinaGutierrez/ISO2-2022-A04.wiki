@@ -133,7 +133,7 @@ The couples of Elena Martín & Luis Javier Horcajada and Ismael Pérez & Marta M
 
 Each Funtional Requirement was mapped to a Use Case, and each Use Case is related to an Iteration. By the way, we need to ask the teacher whether if it necessary to make two tables, one for the client and other for the server (UPLOAD: in the lesson of 18th-Oct we learned about Funtional Grouping, so we will make the estimation with that).
 
-**4. REUQESTS AND QUESTIONS**
+**4. REQUESTS AND QUESTIONS**
 
 Neither requests nor questions in this meeting.
 
