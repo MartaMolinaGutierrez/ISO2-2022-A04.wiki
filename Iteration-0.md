@@ -121,7 +121,7 @@ A 20 minutes meeting for taking a view on the progress of the teamwork.
 
 **1. CHOICE OF THE TYPE OF SYSTEM AND ENVIRONMENT**
 
-We have decided to use Visual Paradigm in version 16.2. We have also decided to use Java as the language of the Application. The version will be determined by the first person uploading code to the repository. We need to ask the teacher whether we have to implement a real client-server application. If so, we will use Spring fo the developing and TomCat for the deployment (UPDATE: in the lesson of 18th-Oct we were told that, although it is not needed to implement the software, we have to design the problem as a client-server application, so we will use Spring and TomCat).
+We have decided to use Visual Paradigm in version 16.2. We have also decided to use Java as the language of the Application. The version will be Java 8. We need to ask the teacher whether we have to implement a real client-server application. If so, we will use Spring fo the developing and TomCat for the deployment (UPDATE: in the lesson of 18th-Oct we were told that, although it is not needed to implement the software, we have to design the problem as a client-server application, so we will use Spring and TomCat).
 
 **2. REVIEW OF THE USE CASE AND REQUIREMENT DIAGRAM**
 
@@ -138,3 +138,6 @@ Each Funtional Requirement was mapped to a Use Case, and each Use Case is relate
 Neither requests nor questions in this meeting.
 
 **ATTENDANTS:** Raúl Barba Rojas, Luis Javier Horcajada Torres, Elena Martín Cantero, Marta Molina Gutiérrez, Ismael Pérez Nieves & Marina Prieto Pech. (Everyone of them has approved this Minute).
+
+***
+
