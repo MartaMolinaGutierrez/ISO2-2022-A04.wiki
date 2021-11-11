@@ -1,3 +1,7 @@
+_**ABSTRACT:** the goal of this iteration was to learn about Git-Hub, make the PUD plan (to do this, we also made the Requirements Diagram and the 
+Basic Use Case Diagram), plan the versions of the project and learn about Maven. This iteration was made by the whole team, and we all were involved 
+in all the tasks and goals, as a way of making a first contact with the project._
+
 **MEETING #1 (01/10/2021)**
 
 A 15 minutes meeting for taking a first contact with the team and talk about our expectations with this teamwork.  
@@ -121,11 +125,11 @@ A 20 minutes meeting for taking a view on the progress of the teamwork.
 
 **1. CHOICE OF THE TYPE OF SYSTEM AND ENVIRONMENT**
 
-We have decided to use Visual Paradigm in version 16.2. We have also decided to use Java as the language of the Application. The version will be Java 8. We need to ask the teacher whether we have to implement a real client-server application. If so, we will use Spring fo the developing and TomCat for the deployment (UPDATE: in the lesson of 18th-Oct we were told that, although it is not needed to implement the software, we have to design the problem as a client-server application, so we will use Spring and TomCat).
+We have decided to use Visual Paradigm in version 16.2. We have also decided to use Java as the language of the Application. The version will be Java 8. We need to ask the teacher whether we have to implement a real client-server application. If so, we will use Spring fo the developing and TomCat for the deployment (UPDATE: in the lesson of 18th-Oct we were told that, although it is not needed to implement the software, we can design the problem as a client-server application, so we will simulate the use of Spring and TomCat).
 
 **2. REVIEW OF THE USE CASE AND REQUIREMENT DIAGRAM**
 
-From the requirements diagram we have detected that one requirement was missing, so we uploaded it. From the Use Case Diagram, we had a Generalization (the parent was the actor "Person" and the childrens were "Manager" and "Employee"). We have decided to remove the Generalization, because once the "Person" is logged, it becomes a "Manager" or an "Employee", so it cannot get logged again.
+From the requirements diagram we have detected that one requirement was missing, so we uploaded it. From the Use Case Diagram, we had a Generalization (the parent was the actor "Person" and the childrens were "Manager" and "Employee"). We have decided to remove the Generalization, because once the "Person" is logged, it becomes a "Manager" or an "Employee", so it cannot get logged again (UPDATE: we have to implement the diagrams taking into account that we have to implement a client-server application).
 
 **3. REVIEW OF THE PROJECT TIME ESTIMATE AND BUDGET**
 
