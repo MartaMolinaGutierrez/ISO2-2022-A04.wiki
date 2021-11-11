@@ -145,3 +145,42 @@ Neither requests nor questions in this meeting.
 
 ***
 
+**MEETING #4 (30/10/2021)**
+
+A 50 minutes meeting for checking some aspects of the project, last version of the Use Case Diagram and time estimation and calendar. 
+
+**BUSINESS OF THE DAY**
+
+    1. Review of the Use Case Diagram
+ 
+    2. Project time estimation and budget
+      
+       2.1. Time estimation and calendar
+      
+       2.2. Budget estimation
+
+    3. Requests and questions
+
+***
+
+**1. REVIEW OF THE USE CASE DIAGRAM**
+Marina and Raul made some changes to the diagrams taking into account previews considerations. The last version of it can be found here: 
+
+**2. PROJECT TIME ESTIMATION AND BUDGET**
+
+_2.1. TIME ESTIMATION AND CALENDAR_
+
+For this meeting, we review the functional grouping made by Elena & Luisja and Marta & Ismael, they can be found here: 
+with this estimations, these two groups are required to make a calendar for the next meeting, so we can have a better overview of the project. For the calendar, it is neccessary to take into account that some parallelization is needed.
+
+_2.2. BUDGET ESTIMATION_
+
+The total cost of the project is: 9740€ worth. To this, we have to add the maintenance cost which is: 348€/year. There is more information at the end of this document: 
+
+**3. REQUESTS AND QUESTION**
+
+Neither requests nor questions in this meeting.
+
+**ATTENDANTS:** Raúl Barba Rojas, Luis Javier Horcajada Torres, Elena Martín Cantero, Marta Molina Gutiérrez, Ismael Pérez Nieves & Marina Prieto Pech. (Everyone of them has approved this Minute).
+
+***
