@@ -1,4 +1,4 @@
-_**ABSTRACT:** the goal of this iteration was to learn about Git-Hub, make the PUD plan (to do this, we also made the Requirements Diagram and the 
+_**ABSTRACT:** the goal of this iteration was to learn about Git-Hub, make the UDP plan (to do this, we also made the Requirements Diagram and the 
 Basic Use Case Diagram), plan the versions of the project and learn about Maven. This iteration was made by the whole team, and we all were involved 
 in all the tasks and goals, as a way of making a first contact with the project._
 
