@@ -184,3 +184,58 @@ Neither requests nor questions in this meeting.
 **ATTENDANTS:** Raúl Barba Rojas, Luis Javier Horcajada Torres, Elena Martín Cantero, Marta Molina Gutiérrez, Ismael Pérez Nieves & Marina Prieto Pech. (Everyone of them has approved this Minute).
 
 ***
+
+**MEETING #5 (09/11/2021)**
+
+Last Iteration 0 meeting. A 90 minutes meeting to close little aspects of the UDP plan and plan the versions of the project. 
+
+**BUSINESS OF THE DAY**
+
+    1. Calendar Review
+ 
+    2. Definition of the branches
+
+    3. Definition of the versions
+
+    4. Requests and wiestions
+
+***
+
+**1. CALENDAR REVIEW**
+
+The calendar was made by Elena & Luisja and Marta & Ismael. Marina & Raul agreed with the planification. The three groups will work a mean of 146 hours. The calendar is avaliable in the following link: 
+
+**2. DEFINITION OF THE BRANCHES**
+
+We decided to make:
+
+*One branch for each iteration (since each iteration corresponds to one Use Case), these branches will be the development branches.
+
+*One hotfix branch for each development branch. Here we will perform the testing phase. 
+
+*A main branch, where all the work will be merged and also important documentation will be upload. 
+
+*One branch for the alpha version, other for the beta version and another one for the gamma version (these will be used in the last iteration, which corresponds to the deployment phase).
+
+**3. DEFINITION OF THE VERSIONS**
+
+The format of the versions are Major.Minor.Patch, the first version of the code will be the 0.0.0. The versions will change the following way:
+
+*Major: it will change in each development cycle until we make the release.
+
+*Minor: it will change once the implementation of an UC is ended.
+
+*Patch: it will change when bug fixes get done.
+
+Here it is shown an example on how the versions will change and also how we will use the branches:
+
+					*PHOTO*
+
+**4. REQUESTS AND QUESTIONS**
+
+Raul suggested that we should do the configuration management plan. In addition, we have some doubts about the branches and versioning that we will ask to the teacher.
+
+
+**ATTENDANTS:** Raúl Barba Rojas, Luis Javier Horcajada Torres, Elena Martín Cantero, Marta Molina Gutiérrez, Ismael Pérez Nieves & Marina Prieto Pech. (Everyone of them has approved this Minute).
+
+***
