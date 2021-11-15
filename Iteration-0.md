@@ -164,18 +164,18 @@ A 50 minutes meeting for checking some aspects of the project, last version of t
 ***
 
 **1. REVIEW OF THE USE CASE DIAGRAM**
-Marina and Raul made some changes to the diagrams taking into account previews considerations. The last version of it can be found here: 
+Marina and Raul made some changes to the diagrams taking into account previews considerations. The last version of it can be found here: [General Use Case Diagram](ISO2_Lab_Project.vpp)
 
 **2. PROJECT TIME ESTIMATION AND BUDGET**
 
 _2.1. TIME ESTIMATION AND CALENDAR_
 
-For this meeting, we review the functional grouping made by Elena & Luisja and Marta & Ismael, they can be found here: 
+For this meeting, we review the time estimations made by Elena & Luisja and Marta & Ismael, they can be found here: [Estimations](Iteration 0/Estimations.pdf)
 with this estimations, these two groups are required to make a calendar for the next meeting, so we can have a better overview of the project. For the calendar, it is neccessary to take into account that some parallelization is needed.
 
 _2.2. BUDGET ESTIMATION_
 
-The total cost of the project is: 9740€ worth. To this, we have to add the maintenance cost which is: 348€/year. There is more information at the end of this document: 
+The total cost of the project is: 9740€ worth. To this, we have to add the maintenance cost which is: 348€/year. There is more information at the end of this document: [Estimations](Iteration 0/Estimations.pdf)
 
 **3. REQUESTS AND QUESTION**
 
@@ -203,7 +203,9 @@ Last Iteration 0 meeting. A 90 minutes meeting to close little aspects of the UD
 
 **1. CALENDAR REVIEW**
 
-The calendar was made by Elena & Luisja and Marta & Ismael. Marina & Raul agreed with the planification. The three groups will work a mean of 146 hours. The calendar is avaliable in the following link: 
+The calendar was made by Elena & Luisja and Marta & Ismael. Marina & Raul agreed with the planification. The three groups will work a mean of 146 hours. For doing the calendar, we decided that some parallelization was needed. The parallelized plan together with the task distribution can be found here: 
+
+The calendar is avaliable in the following link: [Releases Calendar](Iteration 0/Releases calendar.pdf)
 
 **2. DEFINITION OF THE BRANCHES**
 
@@ -211,11 +213,15 @@ We decided to make:
 
 *One branch for each iteration (since each iteration corresponds to one Use Case), these branches will be the development branches.
 
-*One hotfix branch for each development branch. Here we will perform the testing phase. 
+*One testing branch for each iteration branch. Here we will fix some aspects of the code.
 
-*A main branch, where all the work will be merged and also important documentation will be upload. 
+*A main branch.
 
-*One branch for the alpha version, other for the beta version and another one for the gamma version (these will be used in the last iteration, which corresponds to the deployment phase).
+*A master branch.
+
+*The aplha and beta branches for the alpha and beta versions.
+
+*One branch for the alpha version and another one for the beta version (these will be used in the last iteration).
 
 **3. DEFINITION OF THE VERSIONS**
 
