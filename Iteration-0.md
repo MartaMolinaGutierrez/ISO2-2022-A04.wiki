@@ -237,10 +237,11 @@ Here it is shown an example on how the versions will change and also how we will
 
 					*PHOTO*
 
+For the visual paradigm file, we will have one common file. The version will change each time a team upload a phase. For example: if we have uploaded UC1: Requirements, UC1: Analysis, UC2, Requirements and UC3: Requirements, we will be on version v1.4.0. 
+
 **4. REQUESTS AND QUESTIONS**
 
 Raul suggested that we should do the configuration management plan. In addition, we have some doubts about the branches and versioning that we will ask to the teacher.
-
 
 **ATTENDANTS:** Raúl Barba Rojas, Luis Javier Horcajada Torres, Elena Martín Cantero, Marta Molina Gutiérrez, Ismael Pérez Nieves & Marina Prieto Pech. (Everyone of them has approved this Minute).
 
