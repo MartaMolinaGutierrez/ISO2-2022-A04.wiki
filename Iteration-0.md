@@ -171,7 +171,7 @@ Marina and Raul made some changes to the diagrams taking into account previews c
 _2.1. TIME ESTIMATION AND CALENDAR_
 
 For this meeting, we review the time estimations made by Elena & Luisja and Marta & Ismael, they can be found here: [Estimations](Iteration 0/Estimations.pdf)
-with this estimations, these two groups are required to make a calendar for the next meeting, so we can have a better overview of the project. For the calendar, it is neccessary to take into account that some parallelization is needed.
+with this estimations, these two groups are required to make a calendar for the next meeting, so we can have a better overview of the project. For the calendar, it is neccessary to take into account that some parallelization is needed. The parallelization decisions can be found here: [Iteration 0/Parallelization.xlsx](Parallelizations)
 
 _2.2. BUDGET ESTIMATION_
 
