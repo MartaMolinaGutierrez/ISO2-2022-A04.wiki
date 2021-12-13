@@ -235,7 +235,7 @@ The format of the versions are Major.Minor.Patch, the first version of the code 
 
 Here it is shown an example on how the versions will change and also how we will use the branches:
 
-					*PHOTO*
+*Add photo*
 
 For the visual paradigm file, we will have one common file. The version will change each time a team upload a phase. For example: if we have uploaded UC1: Requirements, UC1: Analysis, UC2, Requirements and UC3: Requirements, we will be on version v1.4.0. 
 
