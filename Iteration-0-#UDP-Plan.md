@@ -152,8 +152,27 @@ For the functional grouping we have added all the times for each phase and use c
 
 The total effort in hours needed is 437 hours. We made some parallelizations (this is possible because we have three couples in our team in charge of this project) The main goal is to end these iterations the December 15th. So we assume that we will expend 6 avaliable days (50 hours) for the last iteration. These means that the total length of the project is 487 hours.
 
-For reducing internal fragmentation we have overlapped tasks as much as possible, however, we do not consider the cost and time losses  because we have other projects to work on. It can be seen in Table A the tasks distribution in hours and members. With the estimations we could obtain a releases calendar (see Table B).
+For reducing internal fragmentation we have overlapped tasks as much as possible, however, we do not consider the cost and time losses  because we have other projects to work on. It can be seen in Image A the tasks distribution in hours and members. With the estimations we could obtain a releases calendar (see Image B).
 
-*TABLE A*
+*Image A*
 
-![p1](https://drive.google.com/file/d/1Taga26JMPgyfLNgIqM6NRkXms4wOfdL2/view?usp=sharing)
+![](https://github.com/MartaMolinaGutierrez/ISO2-2022-A04/blob/a2a7fa772f348c25484cd6eee37547e667d9a84a/Iteration%200/p1.png)
+![](https://github.com/MartaMolinaGutierrez/ISO2-2022-A04/blob/a2a7fa772f348c25484cd6eee37547e667d9a84a/Iteration%200/p2.png)
+![](https://github.com/MartaMolinaGutierrez/ISO2-2022-A04/blob/a2a7fa772f348c25484cd6eee37547e667d9a84a/Iteration%200/p3.png)
+
+*Image B*
+
+
+# 6. UDP BUDGET
+
+For the cost we assume that each hour cost 20€ (decided in Meeting#3). So with the total of hours, the budget is 20\*487=9740€ worth. We decided to implement a LDAP service in order to make registrations and logins of the users. We assume that we will have 4 managers and 12 employees, which implies a total of 16 users accessing the application. The Google LDAP service is 2€ per user per month. So to the previous cost, we have to take into account that the maintenance cost will be 348€/year due to this service (see Meeting#4).
+
+# 7. CONCLUSIONS
+
+*How long will it take?*
+
+The iteration 0 began the 1st of October and ends on the 12th of November. The total project hours, with the correspondant releases are 487 hours. We decided to begin iteration 1 on the 15th of November. It ends the 15th of December. The last iteration begins the 16th of December and ends the 23rd of December (as it is the delivery date).
+
+*How much will it cost?*
+
+The total budget is 9740€ for the whole project. The maintenance cost is related to the LDAP server, this cost will be 16 (users) x 2€ x 12 per year.
