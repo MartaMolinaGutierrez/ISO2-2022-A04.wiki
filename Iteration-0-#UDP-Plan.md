@@ -159,9 +159,11 @@ For reducing internal fragmentation we have overlapped tasks as much as possible
 ![](https://github.com/MartaMolinaGutierrez/ISO2-2022-A04/blob/a2a7fa772f348c25484cd6eee37547e667d9a84a/Iteration%200/p1.png)
 ![](https://github.com/MartaMolinaGutierrez/ISO2-2022-A04/blob/a2a7fa772f348c25484cd6eee37547e667d9a84a/Iteration%200/p2.png)
 ![](https://github.com/MartaMolinaGutierrez/ISO2-2022-A04/blob/a2a7fa772f348c25484cd6eee37547e667d9a84a/Iteration%200/p3.png)
+![](https://github.com/MartaMolinaGutierrez/ISO2-2022-A04/blob/25c07dc1c29979fd0a7394e67bdce776ac577fa3/Iteration%200/p4.png)
 
 *Image B*
 
+![](https://github.com/MartaMolinaGutierrez/ISO2-2022-A04/blob/25c07dc1c29979fd0a7394e67bdce776ac577fa3/Iteration%200/p5.png)
 
 # 6. UDP BUDGET
 
