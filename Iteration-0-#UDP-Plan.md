@@ -48,43 +48,112 @@ Only the managers:
 
 Due to the fact that we have two different type of users that have to access and manipulate the same information, and because the environment of our application is going to be a web application, the type of system we have chosen is a client-server system, because we consider that this architecture is the most appropriate for our needs. As there are two different types of users, there will be two different clients, one for each actor’s functionality. There will also be one server (decided after the class of 18th of Oct, see Meeting#3).
 
-	4. USE CASES AND ITERATIONS
-Each functional requirement is mapped to a use case, and each use case is mapped to an iteration (this limits the UDP potential but it advocates for simplicity). The priority is assigned according to the dependencies between the use cases. The use cases less dependent are the ones with more priority[1]. [1]1 is more priority than 2.
-	- Priority 1:
-		○ FR1- Login: this FR has priority 1 because it is the baseline of the program. To implement the other functionalities we need to know which type of user is logged. This FR does not depend on the other ones.
-	- Priority 2:
-		○ FR2 - Disease management: the information about campaigns, evolution, vaccines… everything we manage in our application depends on the diseases. This is why firstly we need to create Disease objects.
-	- Priority 3:
-		○ FR3 - Information campaign management.
-		○ FR4 - Disease monitoring management.
-	These FR have the same priority because they depend on FR2, but they do not depend on each other.
-	- Priority 4:
-		○ FR5 - Contact tracking management. It has priority 4 because it depends on FR4.
-		○ FR6 - Vaccination management. It has priority 4 because it depends on FR2 and FR4.
+# 4. USE CASES AND ITERATIONS
 
-	They both have the same priority because they do not depend on each other.
+Each functional requirement is mapped to a use case, and each use case is mapped to an iteration (this limits the UDP potential but it advocates for simplicity). The priority is assigned according to the dependencies between the use cases. The use cases less dependent are the ones with more priority[1]. [1]1 is more priority than 2.
+
+Priority 1:
+
+* FR1- Login: this FR has priority 1 because it is the baseline of the program. To implement the other functionalities we need to know which type of user is logged. This FR does not depend on the other ones.
+
+Priority 2:
+
+* FR2 - Disease management: the information about campaigns, evolution, vaccines… everything we manage in our application depends on the diseases. This is why firstly we need to create Disease objects.
+
+Priority 3:
+
+* FR3 - Information campaign management.
+
+* FR4 - Disease monitoring management.
+
+These FR have the same priority because they depend on FR2, but they do not depend on each other.
+
+Priority 4:
+
+* FR5 - Contact tracking management. It has priority 4 because it depends on FR4.
+
+* FR6 - Vaccination management. It has priority 4 because it depends on FR2 and FR4.
+
+They both have the same priority because they do not depend on each other.
 	
-	- Priority 5:
-		○ FR7 - Statistics generation.
+Priority 5:
+
+* FR7 - Statistics generation.
 	
-	It has priority 5 because it depends on FR2, FR3, FR4 and FR6.
+It has priority 5 because it depends on FR2, FR3, FR4 and FR6.
 	
 In Table 1 can be seen the conclusions obtained:
 
-|FR|	UC|	ITERATION|	PRIORITY|	DEFINITION|
+|**FR#**|**UC**|**ITERATION**|**PRIORITY**|**DEFINITION**|
+| :-: | :-: | :-: | :-: | :-: |
+|**FR.1**|**UC1**|**It1**|1|Login|
+|**FR.2**|**UC2**|**It2**|2|Disease management|
+|**FR.3**|**UC3**|**It3**|3|Information campaign management|
+|**FR.4**|**UC4**|**It4**|3|Disease monitoring management|
+|**FR.5**|**UC5**|**It5**|4|Contact tracking management|
+|**FR.6**|**UC6**|**It6**|4|Vaccination management|
+|**FR.7**|**UC7**|**It7**|5|Statistics generation|
 
-|---------------------------------------------------------|
+This was decided in Meeting#2 and Meeting #3.
 
-|FR.1|	UC1|	It1|	1|	Login|
+We have also determined which iterations composed each phase for each cycle of UDP (decided in Meeting#6). In the inception phase we have included It0, which milestone is to define the life cycle goals. In the elaboration phase, we have included those iteration which will be the system architecture baseline. In the construction phase, we included the iterations which will build the product. And in transition phase, we included the last iteration, in charged of product delivery. In Table 2 it can be observed the conclusions obtained:
 
-|FR.2|	UC2|	It2|	2|	Disease management|
+|**PHASE**|**INCEPTION**|**ELABORATION**|**CONSTRUCTION**|**TRANSITION**|
+| :-: | :-: | :-: | :-: | :-: |
+|**ITERATIONS INVOLVED**|It0|It1, It2|It3, It4, It5, It6, It7|It8 (last iteration)|
 
-|FR.3|	UC3|	It3|	3|	Information campaign management|
+# 5. TIME ESTIMATION
 
-|FR.4|	UC4|	It4|	3|	Disease monitoring management|
+The effort for each discipline of an iteration was calculated by estimating the effort for each client and for the server. Then a functional grouping between the four tables was made (this tables were made for Meeting#4). Note that the effort was calculated in hours. Disciplines’ times were calculated for one pair (as we work in couples). The use of spring is also taken into account in the tables. The time was calculated based on our own experience with other projects.
 
-|FR.5|	UC5|	It5|	4|	Contact tracking management|
+*SERVER ESTIMATION*
 
-|FR.6|	UC6|	It6|	4|	Vaccination management|
+|**Req#**|**UC**|**Definition**|**Priority**|**Reqs**|**Analysis**|**Design**|**Implementation**|**Testing**|
+| :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
+|**FR.1**|UC1|Login|1|3|7|13|25|8|
+|**FR.2**|UC2|Disease management|2|3|8|15|30|9|
+|**FR.3**|UC3|Information campaign management|3|2|5|9|17|4|
+|**FR.4**|UC4|Disease monitoring management|3|3|7|8|20|5|
+|**FR.5**|UC5|Contact tracking management|4|1|6|8|13|2|
+|**FR.6**|UC6|Vaccination management|4|2|5|6|13|3|
+|**FR.7**|UC7|Statistics generation|5|2|4|16|32|6|
 
-|FR.7|	UC7|	It7|	5|	Statistics generation|
+*MANAGER ESTIMATION (client)*
+
+|**Req#**|**UC**|**Definition**|**Priority**|**Reqs**|**Analysis**|**Design**|**Implementation**|**Testing**|
+| :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
+|**FR.1**|UC1|Login|1|1|3|5|10|4|
+|**FR.2**|UC7|Statistics generation|5|2|2|4|10|4|
+
+*EMPLOYEE ESTIMATION (client)*
+
+|**Req#**|**UC**|**Definition**|**Priority**|**Reqs**|**Analysis**|**Design**|**Implementation**|**Testing**|
+| :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
+|**FR.1**|UC1|Login|1|1|2|3|4|2|
+|**FR.2**|UC2|Disease management|2|2|5|6|10|4|
+|**FR.3**|UC3|Information campaign management|3|1|3|5|10|2|
+|**FR.4**|UC4|Disease monitoring management|3|2|4|6|12|3|
+|**FR.5**|UC5|Contact tracking management|4|4|4|6|16|3|
+|**FR.6**|UC6|Vaccination management|4|2|4|5|8|2|
+
+*FUNCTIONAL GROUPING*
+
+For the functional grouping we have added all the times for each phase and use case. For the implementation part, we decided to use Spring, so we estimate that it will save us like a 30% of Implementation time. So in this table, it can be appreciated that the implementation takes a lot less time.
+
+|**Req#**|**UC**|**Definition**|**Priority**|**Reqs**|**Analysis**|**Design**|**Implementation**|**Testing**|
+| :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
+|**FR.1**|UC1|Login|1|5|12|21|27|14|
+|**FR.2**|UC2|Disease management|2|5|13|21|28|13|
+|**FR.3**|UC3|Information campaign management|3|3|8|14|19|6|
+|**FR.4**|UC4|Disease monitoring management|3|5|11|14|22|8|
+|**FR.5**|UC5|Contact tracking management|4|5|10|14|20|5|
+|**FR.6**|UC6|Vaccination management|4|4|9|11|15|5|
+|**FR.7**|UC7|Statistics generation|5|4|6|20|29|10|
+
+The total effort in hours needed is 437 hours. We made some parallelizations (this is possible because we have three couples in our team in charge of this project) The main goal is to end these iterations the December 15th. So we assume that we will expend 6 avaliable days (50 hours) for the last iteration. These means that the total length of the project is 487 hours.
+
+For reducing internal fragmentation we have overlapped tasks as much as possible, however, we do not consider the cost and time losses  because we have other projects to work on. It can be seen in Table A the tasks distribution in hours and members. With the estimations we could obtain a releases calendar (see Table B).
+
+*TABLE A*
+
+![p1](https://drive.google.com/file/d/1Taga26JMPgyfLNgIqM6NRkXms4wOfdL2/view?usp=sharing)
