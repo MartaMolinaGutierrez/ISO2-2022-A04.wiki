@@ -1,3 +1,5 @@
+UDP Plan section explains the time estimations, the calendar and some decisions about the statement: composition of the work team, identifications of the functional requirements, mapping of the functional requirements with the use cases, mapping of the use cases with the iterations and identification of the actors of the system. Also the cost of the project is explained.
+
 # 1. TEAM
 
 The team is composed by 6 people with more or less the same competencies. This implies that the 6 of us will work in every part of the project, not having a specialized role in the different disciplines of a cycle. This decision was made because we all want to experience all the disciplines, and we all have more or less the same availability (This was discussed in Meeting#3).
