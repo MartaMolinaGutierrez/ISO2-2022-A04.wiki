@@ -1,4 +1,4 @@
-In this section, we are going to identify some quality characteristics, and we will also discuss how we could introduce them in the project itself through both functional and non-functional requirements. However, beware that some of them will involve functional and non-functional requirements while others might only involve non-functional requirements, this will easily be understood later on.
+In this section, we are going to identify some quality characteristics (decided in Meeting #10), and we will also discuss how we could introduce them in the project itself through both functional and non-functional requirements. However, beware that some of them will involve functional and non-functional requirements while others might only involve non-functional requirements, this will easily be understood later on.
 
 # 1. CONFIDENTIALITY
 
