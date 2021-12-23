@@ -1,3 +1,5 @@
+Iteration 3 corresponds to UC3 and FR3. They have beed described as "Information Campaign Management", which means that the system must be able to manage all the possible information (dates, diseases involved…) about a disease information campaign.
+
 ## REQUIREMENTS
 
 Done by Rául and Marina (16th November)
