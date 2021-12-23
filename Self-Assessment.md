@@ -8,7 +8,7 @@ We all learned to:
 
 * **Tools and how software should be developed**. We all learned a lot about Git-hub and Maven.
 
-The team all agreed that we evaluate our team performance with and 8.5 to 9.5. Things could be better, but we all worked for each other, like real Smartans.
+The team all agreed that we evaluate our team performance with and 8.5 to 9.5. Things could be better, but we all worked for each other, like real **Smartans!!**.
 
 # RAUL BARBA ROJAS
 
