@@ -71,7 +71,7 @@ For the design phase we decided to make a class diagram.
 
 Done by Elena and Luis Javier (2nd December)
 
-Although we had to pull from main, as we decided in Meeting #7 not to merge any iteration with main until we uderstand Maven, we pull from iteration 1.
+Although we had to pull from main, as we decided in Meeting #7 not to merge any iteration with main until we uderstand Maven, we pull from iteration 1. Once we had iteration 1 and 2 in main, we pull from it.
 
 Classes versioning (decided in Meeting #8):
 
