@@ -104,7 +104,15 @@ We have also determined which iterations composed each phase for each cycle of U
 | :-: | :-: | :-: | :-: | :-: |
 |**ITERATIONS INVOLVED**|It0|It1, It2|It3, It4, It5, It6, It7|It8 (last iteration)|
 
-# 5. TIME ESTIMATION
+# 5. GENERAL USE CASE DIAGRAM
+
+The general use case diagram was obtaing with the functional requirements and use cases caugth in Meeting #2. The diagram can be seen here:
+
+![](https://github.com/MartaMolinaGutierrez/ISO2-2022-A04/blob/3f93246361944b88edc8b828c611a7f830082520/Iteration%200/p6.png)
+![](https://github.com/MartaMolinaGutierrez/ISO2-2022-A04/blob/3f93246361944b88edc8b828c611a7f830082520/Iteration%200/p7.png)
+![](https://github.com/MartaMolinaGutierrez/ISO2-2022-A04/blob/3f93246361944b88edc8b828c611a7f830082520/Iteration%200/p8.png)
+
+# 6. TIME ESTIMATION
 
 The effort for each discipline of an iteration was calculated by estimating the effort for each client and for the server. Then a functional grouping between the four tables was made (this tables were made for Meeting#4). Note that the effort was calculated in hours. Disciplines’ times were calculated for one pair (as we work in couples). The use of spring is also taken into account in the tables. The time was calculated based on our own experience with other projects.
 
