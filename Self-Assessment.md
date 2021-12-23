@@ -2,11 +2,13 @@
 
 We all learned to:
 
-* **Work as a team**
+* **Work as a team**: this was very important and we have been able to prove that if we would not have worked as a team, this project would not be at the point it is now. All the components were important and we really needed 6 people to get this done.
 
 * **Learn about how a project works** how it should be organized and follow.
 
-* **Tools and how software should be developed**
+* **Tools and how software should be developed**. We all learned a lot about Git-hub and Maven.
+
+The team all agreed that we evaluate our team performance with and 8.5 to 9.5. Things could be better, but we all worked for each other, like real Smartans.
 
 # RAUL BARBA ROJAS
 
