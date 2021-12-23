@@ -70,7 +70,7 @@ In persistence we can find the class Disease_repository.
 
 Done by Elena and Luis Javier (30th November)
 
-Although we had to pull from main, as we decided in Meeting #7 not to merge any iteration with main until we uderstand Maven, we pull from iteration 1.
+Although we had to pull from main, as we decided in Meeting #7 not to merge any iteration with main until we uderstand Maven, we pull from iteration 1. Once we had iteration 1 in main, we pull from it.
 
 Class versioning (decided in Meeting #8):
 
