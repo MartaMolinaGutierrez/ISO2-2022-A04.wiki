@@ -78,7 +78,7 @@ Classes versions:
 >  
 > System version: v0.1.0
 >  
-> Aproved in Meeting #8.
+> Aproved in Meeting #8 and Meeting #10 after corrections.
 
 ## TESTING
 
