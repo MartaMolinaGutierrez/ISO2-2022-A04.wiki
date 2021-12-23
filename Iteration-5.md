@@ -96,11 +96,11 @@ Class versioning (decided in Meeting #10)
 
 The pull reques was made the 14th of December (we do not consider the delay of one day). 
 
-Problems detected: no problems were detected during this phase. 
-
-System version: v0.5.0
-
-Aproved in Meeting #11.
+> Problems detected: no problems were detected during this phase. 
+>
+> System version: v0.5.0
+>
+> Aproved in Meeting #11.
 
 ## TESTING
 
