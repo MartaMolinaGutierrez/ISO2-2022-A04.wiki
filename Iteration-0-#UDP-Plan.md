@@ -177,11 +177,11 @@ For reducing internal fragmentation we have overlapped tasks as much as possible
 
 **THE FINAL RELEASE WOULD BE THE 23rd OF DECEMBER**
 
-# 6. UDP BUDGET
+# 7. UDP BUDGET
 
 For the cost we assume that each hour cost 20€ (decided in Meeting#3). So with the total of hours, the budget is 20\*487=9740€ worth. We decided to implement a LDAP service in order to make registrations and logins of the users. We assume that we will have 4 managers and 12 employees, which implies a total of 16 users accessing the application. The Google LDAP service is 2€ per user per month. So to the previous cost, we have to take into account that the maintenance cost will be 348€/year due to this service (see Meeting#4).
 
-# 7. CONCLUSIONS
+# 8. CONCLUSIONS
 
 *How long will it take?*
 
