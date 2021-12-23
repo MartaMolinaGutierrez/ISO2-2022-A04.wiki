@@ -1,3 +1,5 @@
+Iteration 1 corresponds to UC1 and FR1. They have beed described as "Login", which means that the system must be able to get users loged validating their credentials and initializing the environment depending on the user loged.
+
 ## REQUIREMENTS
 
 Done by Rául and Marina (15th November)
