@@ -66,13 +66,13 @@ Done by Elena and Luis Javier (24th November)
 
 Classes versions:
 
-* IU_ClientLogin: v0.1.0
+    * IU_ClientLogin: v0.1.0
 
-* Control_ClientLogin: v0.1.0
+    * Control_ClientLogin: v0.1.0
 
-* Person: v0.1.0
+    * Person: v0.1.0
 
-* Person_Controller: v0.1.0
+    * Person_Controller: v0.1.0
 
 > Problems detected: we did not increment the versions of the classes because we did not have understood how versioning worked properly. We decided that this was not a big problem, in another commit we fixed it, and decided how to act in the following implementations (see Meeting #8).
 >  
