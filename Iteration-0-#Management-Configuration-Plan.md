@@ -22,7 +22,7 @@ We decided in Meeting#5 to create the following branches:
 
 We initialize the version numbers to 0.0.0. And for every module that is going to be developed (1 module = 1 iteration in our case), we will increase the minor in 1 unit, because we are adding new functionalities that are compatible with the previous version, so we increase the minor in 1 unit and we reset the patch to 0, according to the semantic versioning rules that we are using.
 
-As a consequence, the resulting system versions after the realization of every module in its corresponding branch (we will define the branches later) are the following ones:
+As a consequence, the resulting system versions after the realization of every module in its corresponding branch (we will define the branches later) are the following ones (decided in Meeting #5):
 
 *1. Iteration 1: v0.0.0 → v.0.1.0*
 
@@ -86,11 +86,14 @@ During Meeting #8 we decided that the versions of the visual paradigm files will
 # 6. PLANNED RELEASES
 
 There are going to be 3 releases: alpha, beta and commercial release.
+
 * The alpha version will have almost all the functionalities but we expect to have errors. The first version will be the 1.0.1-alpha, and it will be released 16th of December.
 
 * The beta version will be released with all the functionalities implemented and some erors fixed. The first version will be the 1.0.2-beta, and it will be released the 22nd of December.
 
 * And the final one will be released when all the erors ans bugs have been corrected. The first version will be the 1.0.0., and it will be released the 23rd of December. From this point on, there will only be some bug fixes that appear after the final release.
+
+The versioning of releases was decided during Meeting #5.
 
 # 7. CCB ELECTION 
 
