@@ -1,5 +1,8 @@
-## **Welcome to the Smartans wiki!!!** 
-(Well, for evaluation time we are just Team A04). We are a 6 people team composed by.
+## **Welcome to the Smartans wiki!!** 
+
+![](https://github.com/MartaMolinaGutierrez/ISO2-2022-A04/blob/384c7548d19054c395c051a15477a3dee15811e0/Iteration%200/smartans.png)
+
+(Well, for evaluation time we are just Team A04 👍). We are a 6 people team composed by.
 
     Raul Barba Rojas - our CCB
 
