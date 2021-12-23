@@ -1,20 +1,23 @@
-Welcome to the Smartans wiki!!! (well, for evaluation time we are Team A04). We are a 6 people team composed by.
+## **Welcome to the Smartans wiki!!!** 
+(Well, for evaluation time we are just Team A04). We are a 6 people team composed by.
 
-* Raul Barba Rojas - our CCB
+    Raul Barba Rojas - our CCB
 
-* Luis Javier Horcajada 
+    Luis Javier Horcajada 
 
-* Elena Martín Cantero
+    Elena Martín Cantero
 
-* Marta Molina Gutiérrez - our secretary
+    Marta Molina Gutiérrez - our secretary
 
-* Ismael Pérez Nieves - our project manager
+    Ismael Pérez Nieves - our project manager
 
-* Marina Prieto Pech
+    Marina Prieto Pech
 
 The environment we are using for this project is composed by:
 
-* Eclipse, programming in Java-8
+* Eclipse IDE
+
+* Programming lenguage, Java-8
 
 * Visual Paradigm in version 16.2
 
@@ -24,4 +27,4 @@ The environment we are using for this project is composed by:
 
 * TomCat for deployment (this has been simulated because we have not implemented code)
 
-In this wiki you will find all the information related to our project: the UDP planning, the Configuration Management plan, the iterations information, the quality characteristics which leads our project, and of course, all the meetings we performed to form all these information.
+In this wiki you will find all the information related to our project: the UDP planning, the Configuration Management plan, the iterations information, the quality characteristics which leads our project, maintenance planning, self-assesment evaluation, and of course, all the meetings we performed to form all these information.
