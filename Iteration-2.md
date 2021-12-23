@@ -72,7 +72,7 @@ Done by Elena and Luis Javier (30th November)
 
 Although we had to pull from main, as we decided in Meeting #7 not to merge any iteration with main until we uderstand Maven, we pull from iteration 1.
 
-Class versioning:
+Class versioning (decided in Meeting #8):
 
     UC2 - Implementation of Disease_repository (v0.1.0)
     UC2 - Implementation of Disease_controller (v0.4.0)
