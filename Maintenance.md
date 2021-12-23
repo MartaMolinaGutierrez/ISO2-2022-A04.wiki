@@ -1,1 +1,5 @@
-**mantenimiento**
+For maintenance we are going to take into account the LDAP service, and the several changes that must be done after our final release. 
+
+**LDAP service**: at a first instance we estimated the cost for 16 users. During Meeting #11, we considered that it was better if we calculate this cost depending on N, being N the number of users using our application. So the only maintenance cost that will must be taken into account is 2€ x 12 months x N users.
+
+**Changes after final release**: the final release is the 23rd of December. After that date, the program can present errors and bugs, although we have tried to avoid all of them. Also new needs and new functionalities must be needed in a future. For this, we have tried to keep everything well documented (and in case we have made code, we would have tried to make a clean and scalable code).
