@@ -68,3 +68,19 @@ My mark: 8 to 9, because I worked well with the team but maybe I could be better
 
 # MARINA PRIETO PECH
 
+Work as a team:
+
+Teamwork went really good, i felt like we really worked fine together. Only thing i can say about that 
+is that i couldn't do as much as i would've wanted to, because of personal problems and schedule incompatibilites
+for classes.
+
+GitFlow:
+
+I think we handled the gitflow correctly, excluding the initial branch creation, but the gitflow organization
+was really useful and effective for our team.
+
+Other:
+
+I feel like it was really useful work because it showed us how to teamwork while trying to fix problems on the
+way and understanding the project in general
+
